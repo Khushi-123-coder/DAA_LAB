@@ -10,8 +10,8 @@
 
 ### LAB RECORD
 
-**Student Name:** Khushbu Saini  
-**Enrollment Number:** 240052  
+**Student Name:** Khushi Goyal  
+**Enrollment Number:** 240054  
 **Faculty Name:** Dr. P. K. Bishnoi
 
 Mody University of Science and Technology  
