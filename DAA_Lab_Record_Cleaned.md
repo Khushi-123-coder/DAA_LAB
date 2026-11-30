@@ -52,7 +52,7 @@ Lakshmangarh, Rajasthan
 | 24 | Prims algorithm | [Program 24](#program-24) |
 | 25 | Krushal algorithm | [Program 25](#program-25) |
 | 26 | FLoyd Warshell | [Program 26](#program-26) |
-| 27 | 01 Knapsack problem | [Program 27](#program-27)01 |
+| 27 | 01 Knapsack problem | [Program 27](#program-27) |
 | 28 | Fractional Knapsack | [Program 28](#program-28) |
 
 ---
