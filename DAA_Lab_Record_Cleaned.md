@@ -45,15 +45,15 @@ Lakshmangarh, Rajasthan
 | 17 | Directed Graph | [Program 17](#program-17-directed-graph) |
 | 18 | Weighted Graph | [Program 18](#program-18-weighted-graph) |
 | 19 | Directed and Weighted Graph | [Program 19](#program-19-directed-and-weighted-graph) |
-| 20 | BFS Graph | [Program 20](#program-20)bfs-graph) |
-| 21 | DFS Graph | [Program 21](#program-21)dfs-graph) |
-| 22 | Dijkstra algorithm | [Program 22](#program-22)dijkstra-algorithm) |
-| 23 | Bellman Ford | [Program 23](#program-23)bellman-ford) |
-| 24 | Prims algorithm | [Program 24](#program-24)prims-algorithm) |
-| 25 | Krushal algorithm | [Program 25](#program-25)krushal-algorithm) |
-| 26 | FLoyd Warshell | [Program 26](#program-26)floyd-warshell) |
-| 27 | 01 Knapsack problem | [Program 27](#program-27)01-knapsack-problem) |
-| 28 | Fractional Knapsack | [Program 28](#program-28)fractional-knapsack) |
+| 20 | BFS Graph | [Program 20](#program-20) |
+| 21 | DFS Graph | [Program 21](#program-21) |
+| 22 | Dijkstra algorithm | [Program 22](#program-22) |
+| 23 | Bellman Ford | [Program 23](#program-23) |
+| 24 | Prims algorithm | [Program 24](#program-24) |
+| 25 | Krushal algorithm | [Program 25](#program-25) |
+| 26 | FLoyd Warshell | [Program 26](#program-26) |
+| 27 | 01 Knapsack problem | [Program 27](#program-27)01 |
+| 28 | Fractional Knapsack | [Program 28](#program-28) |
 
 ---
 
